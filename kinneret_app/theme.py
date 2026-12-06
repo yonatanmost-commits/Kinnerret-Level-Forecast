@@ -355,3 +355,5 @@ def inject_theme() -> None:
     """Inject the WATERLINE design system. Call once per page, after
     st.set_page_config(), before rendering content."""
     st.markdown(_CSS, unsafe_allow_html=True)
+    from pwa import inject_head  # app icon + manifest on every page
+    inject_head()

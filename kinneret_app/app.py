@@ -14,6 +14,7 @@ from app_utils import (
     COLOURS,
 )
 from theme import inject_theme, style_plotly, PALETTE
+from pwa import install_prompt
 
 st.set_page_config(
     page_title="Kinneret Forecast",
@@ -78,6 +79,8 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
+
+install_prompt()
 
 if current_level < LEVEL_LEGAL_MIN:
     st.error("⚠️  Lake is below the lower management (red) line.")

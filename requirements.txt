@@ -12,6 +12,11 @@
 # The training pipeline does need them; see Automation/requirements-pipeline.txt
 
 streamlit==1.57.0
+# Streamlit 1.57's gzip middleware breaks on newer starlette: 1.4.x needs a
+# GZipResponder argument it doesn't pass (every file 500s), and from 1.5 PNGs
+# skip gzip, which it mishandles (500). The home-screen icons are PNGs.
+# Lift this pin when Streamlit is upgraded.
+starlette<1.4
 pandas==3.0.2
 numpy==2.4.4
 scikit-learn==1.8.0
