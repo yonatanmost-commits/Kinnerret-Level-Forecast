@@ -12,7 +12,6 @@ Date,station,original_value,new_value,reason,layer
 2018-05-01,JORDAN - BAPTISM SITE,604414.77,,monthly_IQR_3x (see station/month for bounds),monthly
 2018-05-02,JORDAN - BAPTISM SITE,584518.63,,monthly_IQR_3x (see station/month for bounds),monthly
 2018-12-08,JORDAN - BAPTISM SITE,851535.44,,monthly_IQR_3x (see station/month for bounds),monthly
-2018-12-13,JORDAN - BAPTISM SITE,832462.67,,monthly_IQR_3x (see station/month for bounds),monthly
 2018-12-14,JORDAN - BAPTISM SITE,905900.89,,monthly_IQR_3x (see station/month for bounds),monthly
 2018-12-15,JORDAN - BAPTISM SITE,930846.02,,monthly_IQR_3x (see station/month for bounds),monthly
 2018-12-16,JORDAN - BAPTISM SITE,897558.25,,monthly_IQR_3x (see station/month for bounds),monthly
@@ -768,9 +767,9 @@ Date,station,original_value,new_value,reason,layer
 2018-05-01,JORDAN - BAPTISM SITE,,552340.9133333333,interpolated_gap<=3d,interpolated
 2018-05-02,JORDAN - BAPTISM SITE,,533071.1766666666,interpolated_gap<=3d,interpolated
 2018-12-08,JORDAN - BAPTISM SITE,,646086.925,interpolated_gap<=3d,interpolated
-2018-12-13,JORDAN - BAPTISM SITE,,730049.138,interpolated_gap<=3d,interpolated
-2018-12-14,JORDAN - BAPTISM SITE,,740824.476,interpolated_gap<=3d,interpolated
-2018-12-15,JORDAN - BAPTISM SITE,,751599.814,interpolated_gap<=3d,interpolated
+2018-12-14,JORDAN - BAPTISM SITE,,817634.625,interpolated_gap<=3d,interpolated
+2018-12-15,JORDAN - BAPTISM SITE,,802806.5800000001,interpolated_gap<=3d,interpolated
+2018-12-16,JORDAN - BAPTISM SITE,,787978.535,interpolated_gap<=3d,interpolated
 2019-01-26,JORDAN - BAPTISM SITE,,1511485.8966666667,interpolated_gap<=3d,interpolated
 2019-01-27,JORDAN - BAPTISM SITE,,1448639.5533333332,interpolated_gap<=3d,interpolated
 2019-03-01,JORDAN - BAPTISM SITE,,1162499.8199999998,interpolated_gap<=3d,interpolated
