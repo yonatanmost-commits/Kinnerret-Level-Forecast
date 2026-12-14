@@ -1,6 +1,6 @@
 {
-  "trained_through": "2026-12-13",
-  "n_rows_total": 8932,
+  "trained_through": "2026-12-14",
+  "n_rows_total": 8933,
   "s1_features": [
     "rainfall_mm",
     "rainfall_lag1_mm",
@@ -101,5 +101,5 @@
   },
   "s2_direct": true,
   "winner": "baseline_gbr",
-  "retrained_at": "2026-12-13"
+  "retrained_at": "2026-12-14"
 }
