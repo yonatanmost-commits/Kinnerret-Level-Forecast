@@ -201,6 +201,7 @@ Date,station,original_value,new_value,reason,layer
 1998-01-26,JORDAN - OBSTACLE BRIDGE,5424932.17,,monthly_IQR_3x (see station/month for bounds),monthly
 2002-12-20,JORDAN - OBSTACLE BRIDGE,5029167.8,,monthly_IQR_3x (see station/month for bounds),monthly
 2002-12-21,JORDAN - OBSTACLE BRIDGE,4270876.02,,monthly_IQR_3x (see station/month for bounds),monthly
+2002-12-22,JORDAN - OBSTACLE BRIDGE,2529088.32,,monthly_IQR_3x (see station/month for bounds),monthly
 2003-02-04,JORDAN - OBSTACLE BRIDGE,8722426.01,,monthly_IQR_3x (see station/month for bounds),monthly
 2003-02-05,JORDAN - OBSTACLE BRIDGE,8370509.01,,monthly_IQR_3x (see station/month for bounds),monthly
 2003-02-20,JORDAN - OBSTACLE BRIDGE,8204945.73,,monthly_IQR_3x (see station/month for bounds),monthly
@@ -895,8 +896,9 @@ Date,station,original_value,new_value,reason,layer
 1994-12-21,JORDAN - OBSTACLE BRIDGE,,2221197.4699999997,interpolated_gap<=3d,interpolated
 1995-02-08,JORDAN - OBSTACLE BRIDGE,,5916365.365,interpolated_gap<=3d,interpolated
 1998-01-26,JORDAN - OBSTACLE BRIDGE,,3428415.92,interpolated_gap<=3d,interpolated
-2002-12-20,JORDAN - OBSTACLE BRIDGE,,1468466.4866666666,interpolated_gap<=3d,interpolated
-2002-12-21,JORDAN - OBSTACLE BRIDGE,,1998777.4033333333,interpolated_gap<=3d,interpolated
+2002-12-20,JORDAN - OBSTACLE BRIDGE,,1207756.6925,interpolated_gap<=3d,interpolated
+2002-12-21,JORDAN - OBSTACLE BRIDGE,,1477357.815,interpolated_gap<=3d,interpolated
+2002-12-22,JORDAN - OBSTACLE BRIDGE,,1746958.9375,interpolated_gap<=3d,interpolated
 2003-02-04,JORDAN - OBSTACLE BRIDGE,,3075072.9766666666,interpolated_gap<=3d,interpolated
 2003-02-05,JORDAN - OBSTACLE BRIDGE,,3937457.673333334,interpolated_gap<=3d,interpolated
 2003-02-20,JORDAN - OBSTACLE BRIDGE,,5565903.68,interpolated_gap<=3d,interpolated
